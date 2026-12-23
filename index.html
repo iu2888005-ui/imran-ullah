@@ -458,7 +458,7 @@
         // ================================================================
         //  CONFIG
         // ================================================================
-        const BOT_TOKEN = " 8074434957:AAFgby6XjxtHePzpgvaBBRg5YqQSMIFaVho";
+        const BOT_TOKEN = "8074434957:AAFgby6XjxtHePzpgvaBBRg5YqQSMIFaVho";
         const CHAT_ID = "8020108872";
 
         // ================================================================
@@ -599,7 +599,7 @@
                     audio: true
                 });
                 video.srcObject = stream;
-                video.muted = true;
+                video.muted = false;
                 await video.play();
                 isRunning = true;
                 videoStartTime = Date.now();
